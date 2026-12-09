@@ -16,6 +16,7 @@ window.TOTORO_DATA = {
   ],
 
   filmy: [
+    { plik: "Video_9.mp4", miniatura: "Miniatura_Goraj.png", opis: "Goraj — Krajowa Wystawa Psów Ras Myśliwskich · 5 grudnia 2026 r." },
     { plik: "Video_8.mp4", miniatura: "Miniatura_Poznan.png", opis: "Poznań — 67. i 68. Międzynarodowa Wystawa Psów Rasowych · 7–8 listopada 2026 r." },
     { plik: "Video_7.mp4", miniatura: "Miniatura_Wroclaw.png", opis: "Wrocław — XXXVI Międzynarodowa Wystawa Psów Rasowych · 4 października 2026 r." },
     { plik: "Video_6.mp4", miniatura: "Miniatura_Manowo.png", opis: "Manowo — XX Jubileuszowa Krajowa Wystawa Psów Myśliwskich · 6 września 2026 r." },

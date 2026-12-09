@@ -56,6 +56,22 @@
     @media(max-width:620px){.gallery{grid-template-columns:1fr}.gallery button:nth-child(n){grid-column:auto;grid-row:auto;aspect-ratio:4/3}.media-nav{width:46px;height:46px;font-size:29px}.media-nav.prev{left:8px}.media-nav.next{right:8px}}
     .about-copy p{text-align:justify;text-justify:inter-word;hyphens:auto;-webkit-hyphens:auto;text-wrap:pretty}.champion img.document-photo{object-fit:contain;background:#eee8dc}
     @media(max-width:560px){.about-copy p{font-size:17px;line-height:1.65;text-align:left;hyphens:auto;-webkit-hyphens:auto}}
+    /* Telefon: pełne zdjęcia i tekst bez obcinania */
+    @media(max-width:560px){
+      main{width:100%;max-width:100%;padding:12px;overflow-x:hidden}
+      .page,.shows,.show,.show.show-goraj,.show-body{min-width:0;max-width:100%}
+      .show,.show.show-goraj{height:auto!important;grid-template-columns:minmax(0,1fr)!important}
+      .show>img,.show>img.show-photo-full,.show>img.show-photo-poznan,.show.show-goraj>img{
+        width:100%;height:auto!important;max-height:none!important;aspect-ratio:auto!important;
+        object-fit:contain!important;object-position:center!important;background:var(--paper)
+      }
+      .show-body,.show.show-goraj .show-body{padding:22px 20px 24px!important;display:block}
+      .show h2{font-size:clamp(27px,8.2vw,34px);line-height:1.08;overflow-wrap:anywhere;word-break:normal}
+      .place{font-size:16px;line-height:1.55;overflow-wrap:anywhere}
+      .badges{gap:8px;margin-top:16px}.badge{white-space:normal;line-height:1.25}
+      .videos{width:100%;grid-template-columns:minmax(0,1fr)}
+      .video-card img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+    }
   </style>
 </head>
 <body>
